@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Rishaan Kala</title>
+  <meta name="description" content="Selected projects by Rishaan Kala: web apps, developer tools, aviation software and systems work." />
+  <meta name="theme-color" content="#c6f24e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="wide" data-page="projects">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="frame">
+    <div id="site-header"></div>
+    <main id="main">
+      <section class="page-hero grid-bg" aria-labelledby="page-title">
+        <div>
+          <span class="badge reveal">Selected work <span aria-hidden="true">🛠</span></span>
+          <h1 id="page-title" class="reveal" style="--d:.06s">Projects</h1>
+          <p class="lead reveal" style="--d:.12s">Web apps, developer tools and systems I've built. Open any card for the details.</p>
+        </div>
+        <div class="quote-card reveal" style="--d:.18s">
+          <span class="spark" data-spark></span>
+          <span id="hero-count">Projects</span>
+        </div>
+      </section>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+        <div class="search-box">
+          <span data-search-icon></span>
+          <label class="sr-only" for="q">Search projects</label>
+          <input id="q" type="search" placeholder="Search projects or tech..." autocomplete="off" />
+        </div>
+      </div>
+      <div class="toolbar" id="tag-bar" style="margin-top:0" hidden>
+        <div class="tags"><span class="chip" style="background:var(--purple);color:#fff"></span><button class="btn sm" type="button" id="clear-tag">Clear filter</button></div>
+      </div>
+
+      <div class="project-grid" id="grid" aria-live="polite"></div>
+    </main>
+    <div id="site-footer"></div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

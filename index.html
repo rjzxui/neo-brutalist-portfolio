@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rishaan Kala — Software Developer</title>
+  <meta name="description" content="Rishaan Kala is a software developer building web apps, developer tools and automation. Explore projects, skills and experience." />
+  <meta name="theme-color" content="#c6f24e" />
+  <meta property="og:title" content="Rishaan Kala — Software Developer" />
+  <meta property="og:description" content="Web apps, developer tools and automation, built with clean, efficient code." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/space-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="frame">
+    <div id="site-header"></div>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-left grid-bg">
+          <span class="badge reveal">Hey, I'm <span data-first>Rishaan</span> <span class="wave" aria-hidden="true">👋</span></span>
+          <h1 id="hero-title" class="reveal" style="--d:.06s"><span>Software</span><span>Developer</span></h1>
+          <p class="lead reveal" style="--d:.12s" data-tagline></p>
+          <div class="hero-actions reveal" style="--d:.18s">
+            <a class="btn lime" href="projects.html">View my work <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></g></svg></a>
+            <a class="btn" href="assets/Rishaan-Kala-Resume.pdf" download>Download resume <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></g></svg></a>
+          </div>
+          <div class="reveal" style="--d:.24s">
+            <div class="connect-label">Connect with me</div>
+            <div class="socials" data-socials></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="photo-wrap reveal" style="--d:.1s">
+            <div class="photo" data-hero-art></div>
+            <div class="code-card" aria-label="Developer profile snippet">
+              <pre id="code-typed" aria-hidden="true"></pre>
+              <span class="sr-only">const developer = { code: TypeScript, build: React, ship: GitHub, passion: Aviation and code }</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <a class="label-cell" href="projects.html" style="text-decoration:none" aria-label="Skills, see projects">
+          <h2 id="skills-title">Skills</h2>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg>
+        </a>
+        <ul class="skill-list" data-skills></ul>
+      </section>
+
+      <!-- PROJECTS + CERTS -->
+      <div class="showcase">
+        <section class="projects-panel" id="projects" aria-labelledby="projects-title">
+          <div class="panel-head">
+            <h2 class="panel-title" id="projects-title">Featured projects</h2>
+          </div>
+          <div class="panel-head" style="margin-top:0">
+            <a class="btn sm" href="projects.html">View all projects <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></a>
+            <div class="carousel-nav">
+              <button class="sq-btn" type="button" data-prev aria-label="Previous project"></button>
+              <button class="sq-btn" type="button" data-next aria-label="Next project"></button>
+            </div>
+          </div>
+          <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Featured projects" tabindex="0">
+            <div class="carousel-viewport"><div class="carousel-track" data-track></div></div>
+            <div class="dots" data-dots role="group" aria-label="Choose project"></div>
+          </div>
+        </section>
+
+        <aside class="certs-panel" aria-labelledby="certs-title">
+          <h2 class="panel-title" id="certs-title">Certifications</h2>
+          <div class="cert-stack" data-cert-tiles></div>
+          <a class="btn" href="certifications.html" style="justify-content:space-between;text-align:left">View all<br />certifications <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></a>
+        </aside>
+      </div>
+
+      <!-- EXPERIENCE + CTA -->
+      <div class="experience" id="experience">
+        <a class="label-cell" href="#experience" style="text-decoration:none">
+          <h2>Experience</h2>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v15M6 13l6 6 6-6"/></g></svg>
+        </a>
+        <section class="timeline-wrap" aria-label="Experience timeline">
+          <ol class="timeline" data-timeline style="list-style:none;margin:0"></ol>
+          <a class="btn outline-purple" href="assets/Rishaan-Kala-Resume.pdf" target="_blank" rel="noopener">View full resume <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></a>
+        </section>
+        <section class="cta-cell grid-bg on-purple" aria-labelledby="cta-title">
+          <h2 id="cta-title" class="reveal">Let's build something amazing together.</h2>
+          <button class="btn reveal" type="button" data-contact style="--d:.1s">Get in touch <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></button>
+          <svg class="starburst" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,2 58,22 76,8 76,30 98,28 84,46 100,60 78,64 86,86 64,78 58,100 46,82 28,96 26,74 4,76 18,56 0,42 22,36 12,14 34,22" fill="currentColor" stroke="#000" stroke-width="3" stroke-linejoin="round"/></svg>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

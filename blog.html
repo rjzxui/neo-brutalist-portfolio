@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog — Rishaan Kala</title>
+  <meta name="description" content="Notes on developer tooling, web performance, automation and flight simulation by Rishaan Kala." />
+  <meta name="theme-color" content="#c6f24e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="wide" data-page="blog">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="frame">
+    <div id="site-header"></div>
+    <main id="main">
+      <section class="page-hero grid-bg" aria-labelledby="page-title">
+        <div>
+          <span class="badge reveal">Writing <span aria-hidden="true">✍️</span></span>
+          <h1 id="page-title" class="reveal" style="--d:.06s">Blog</h1>
+          <p class="lead reveal" style="--d:.12s">Notes from building things: what worked, what broke and what I learned.</p>
+        </div>
+      </section>
+
+      <div class="blog-wrap">
+        <div class="box reveal" id="posts">
+          <h2 id="posts-title">First posts are in the works</h2>
+          <p>Nothing is published yet. When the first articles land, they'll appear right here. Want a heads-up? Send a quick note and I'll let you know.</p>
+          <button class="btn lime" type="button" data-contact>Notify me <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></button>
+        </div>
+        <div class="box reveal" style="--d:.1s">
+          <h2>Topics I'll cover</h2>
+          <ul class="topic-list" id="topics"></ul>
+        </div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    (function () {
+      const { D, esc, qs } = window.UI;
+      const posts = D.blog.posts;
+      if (posts.length) {
+        qs("#posts").innerHTML = '<h2>Latest posts</h2>' + posts.map(p =>
+          `<p><a href="${esc(p.href)}"><b>${esc(p.title)}</b></a><br>${esc(p.summary)}</p>`).join("");
+      }
+      qs("#topics").innerHTML = D.blog.topics.map((t, i) => `<li><b>${i + 1}</b>${esc(t)}</li>`).join("");
+    })();
+  </script>
+</body>
+</html>

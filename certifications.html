@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Certifications — Rishaan Kala</title>
+  <meta name="description" content="Certifications and learning milestones of Rishaan Kala, software developer. Filter by category and skill." />
+  <meta name="theme-color" content="#c6f24e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="wide" data-page="certs">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="frame">
+    <div id="site-header"></div>
+
+    <main id="main">
+      <section class="page-hero grid-bg" aria-labelledby="page-title">
+        <div>
+          <span class="badge reveal">Proof of growth <span aria-hidden="true">🏅</span></span>
+          <h1 id="page-title" class="reveal" style="--d:.06s">Certifications</h1>
+          <p class="lead reveal" style="--d:.12s">Milestones that represent my commitment to continuous learning and staying ahead in tech.</p>
+        </div>
+        <div class="quote-card reveal" style="--d:.18s">
+          <span class="spark" data-spark></span>
+          <span>Learning never stops. These certifications are stepping stones, not the destination.</span>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Certification statistics">
+        <div class="label"><span data-award></span> Achievements</div>
+        <div class="stat"><span class="ring" data-i="award"></span><div><div class="num" data-count id="st-certs">0</div><div class="cap">Certifications earned</div></div></div>
+        <div class="stat"><span class="ring" data-i="calendar"></span><div><div class="num" data-count id="st-years">0</div><div class="cap">Years of continuous learning</div></div></div>
+        <div class="stat"><span class="ring" data-i="code"></span><div><div class="num" data-count id="st-skills">0</div><div class="cap">Skills covered</div></div></div>
+        <div class="stat"><span class="ring" data-i="spark"></span><div><div class="num" data-count id="st-cats">0</div><div class="cap">Categories covered</div></div></div>
+      </section>
+
+      <div class="certs-layout">
+        <aside class="side" id="side" aria-label="Filters">
+          <div class="box">
+            <div class="box-title">Browse by category</div>
+            <div class="cat-list" id="cat-list"></div>
+          </div>
+          <div class="box">
+            <div class="box-title lime">Skill areas</div>
+            <div class="skill-tags" id="skill-tags"></div>
+          </div>
+          <div class="box note-card">
+            <svg class="q" viewBox="0 0 24 24" aria-hidden="true" data-quote></svg>
+            <p>Ship it, then make it better.</p>
+            <span class="wedge" aria-hidden="true"></span>
+          </div>
+        </aside>
+
+        <section aria-labelledby="list-title">
+          <div class="list-head">
+            <h2 id="list-title"><span id="result-count">0</span> Certifications</h2>
+            <div class="sort">
+              <button class="btn sm mobile-filter" type="button" id="filter-toggle" aria-expanded="false" aria-controls="side"><span data-filter-icon></span> Filters</button>
+              <label for="sort">Sort by:</label>
+              <select class="select" id="sort">
+                <option value="new">Newest first</option>
+                <option value="old">Oldest first</option>
+                <option value="az">Title A–Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="cert-grid" id="cert-grid" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <section class="journey" aria-labelledby="journey-title">
+        <div class="box">
+          <div class="bar" id="journey-title">My learning journey</div>
+          <div class="chart-wrap" id="chart"></div>
+          <div class="chart-tip" id="chart-tip" aria-live="polite">Tap or hover a point to see what I earned that year.</div>
+        </div>
+      </section>
+
+      <section class="band grid-bg on-lime" aria-labelledby="band-title">
+        <div>
+          <div class="kicker">Always learning.</div>
+          <h2 id="band-title">Always building.</h2>
+        </div>
+        <div class="band-right">
+          <p>I'm constantly exploring new tools, frameworks, and technologies to build better solutions.</p>
+          <a class="btn" href="projects.html">See what I'm building <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></g></svg></a>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/certs.js"></script>
+</body>
+</html>
