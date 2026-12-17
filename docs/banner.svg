@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="KALA, a Neo-Brutalist portfolio template">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="#f5f3ee"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <!-- offset blocks -->
+  <rect x="760" y="46" width="340" height="250" fill="#000" transform="translate(14 14)"/>
+  <rect x="760" y="46" width="340" height="250" fill="#ff7f9e" stroke="#000" stroke-width="6"/>
+  <rect x="820" y="86" width="200" height="170" fill="#7b4df5" stroke="#000" stroke-width="6"/>
+  <polygon points="1010,120 1040,150 1085,135 1068,180 1100,205 1055,210 1050,255 1015,222 975,248 985,200 945,178 990,168" fill="#c6f24e" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
+  <!-- title block -->
+  <rect x="70" y="66" width="560" height="160" fill="#000" transform="translate(12 12)"/>
+  <rect x="70" y="66" width="560" height="160" fill="#c6f24e" stroke="#000" stroke-width="6"/>
+  <text x="100" y="168" font-family="'Arial Black','Archivo Black',Impact,sans-serif" font-size="92" font-weight="900" fill="#000" letter-spacing="-2">KALA</text>
+  <text x="100" y="206" font-family="'Courier New','Space Mono',monospace" font-size="20" font-weight="700" fill="#000">&lt;/&gt; NEO-BRUTALIST PORTFOLIO TEMPLATE</text>
+  <rect x="70" y="262" width="330" height="46" fill="#7b4df5" stroke="#000" stroke-width="5"/>
+  <text x="90" y="292" font-family="'Courier New','Space Mono',monospace" font-size="18" font-weight="700" fill="#fff">ZERO DEPS · NO BUILD STEP</text>
+</svg>
